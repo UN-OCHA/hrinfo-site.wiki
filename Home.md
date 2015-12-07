@@ -1,7 +1,7 @@
 Documentation included on this wiki:
 
 - [Repository Details](https://github.com/humanitarianresponse/site/wiki/HR.info-Repository-Details)
-- [Cleaning up Features]()
+- [Cleaning up Features](https://github.com/humanitarianresponse/site/wiki/Cleaning-Up-Features)
 
 Most of the documentation related to this repository is located elsewhere.
 
