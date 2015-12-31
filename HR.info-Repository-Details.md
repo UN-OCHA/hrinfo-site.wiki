@@ -24,14 +24,14 @@ When you create an issue, help us to prioritise it by adding a label
 - duplicate -- this problem was described elsewhere; this issue can be closed
 - enhancement -- a new feature, or functionality for the site. Ideally tagged with another label as well.
 - hdx -- integrations with https://data.hdx.rwlabs.org/
-- help wanted -- needs follow-up or support from someone else. Once triaged, this label can usually be removed.
 - hid -- integrations with https://humanitarian.id/#/
 - infra / platform -- underlying software (e.g., Drupal, Docker, PHP, contrib modules) and related security patches
 - performance -- making things faster
 - reliefweb -- integration with https://reliefweb.int
 
-Propose removing:
+Removed:
 
+- help wanted -- needs follow-up or support from someone else. Once triaged, this label can usually be removed.
 - invalid -- just close the issue; I don't think we need to keep stats on this
 - question -- use "help wanted"
 
