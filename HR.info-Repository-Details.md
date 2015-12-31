@@ -21,7 +21,6 @@ When you create an issue, help us to prioritise it by adding a label
 - analytics -- Google Analytics, Piwik, and other reporting tools
 - bug -- error with the code, or interface
 - cleanup -- deprecated code or content that needs to be audited / removed
-- duplicate -- this problem was described elsewhere; this issue can be closed
 - enhancement -- a new feature, or functionality for the site. Ideally tagged with another label as well.
 - hdx -- integrations with https://data.hdx.rwlabs.org/
 - hid -- integrations with https://humanitarian.id/#/
@@ -31,6 +30,7 @@ When you create an issue, help us to prioritise it by adding a label
 
 Removed:
 
+- duplicate -- this problem was described elsewhere; this issue can be closed
 - help wanted -- needs follow-up or support from someone else. Once triaged, this label can usually be removed.
 - invalid -- just close the issue; I don't think we need to keep stats on this
 - question -- use "help wanted"
